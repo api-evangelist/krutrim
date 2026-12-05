@@ -1,4 +1,4 @@
-# Krutrim
+# Krutrim Cloud
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Krutrim is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Krutrim Cloud is an India‑based AI‑first cloud platform offering scalable compute, storage, networking, and AI workloads. It provides sandboxed environments for developers, supports GPU‑accelerated instances, and emphasizes security with SOC 2, ISO certifications. The service targets enterprise and developer audiences, offering pay‑as‑you‑go pricing, extensive documentation, and integration with popular AI tools.
+
+**Areas:** Company · Cloud · AI · Platform · India
+
+## Krutrim Cloud on APIs.io
+
+Everything profiled for Krutrim Cloud is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/krutrim/](https://apis.io/providers/krutrim/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Krutrim Cloud API](https://apis.io/apis/krutrim/krutrim-cloud-api/) — Krutrim Cloud provides AI‑first cloud services; documentation is hosted at docs.cloud.olakrutrim.com
+- [Krutrim Cloud API](https://apis.io/apis/krutrim/krutrim-api/) — Krutrim Cloud API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-05); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetKosV1BucketsBucketidResponse](https://apis.io/schemas/krutrim/krutrim-get-kos-v1-buckets-bucketid-response/)
+- [PostInternalKosV1PolicyRequest](https://apis.io/schemas/krutrim/krutrim-post-internal-kos-v1-policy-request/)
+- [PostKosV1BucketsBucketidObjectsMetadataResponse](https://apis.io/schemas/krutrim/krutrim-post-kos-v1-buckets-bucketid-objects-metadata-response/)
+- [PostV1InferenceTasksRequest](https://apis.io/schemas/krutrim/krutrim-post-v1-inference-tasks-request/)
+- [PutKosV1BucketsBucketidLifecycleRulesRuleidRequest](https://apis.io/schemas/krutrim/krutrim-put-kos-v1-buckets-bucketid-lifecycle-rules-ruleid-request/)
+- [PutKosV1BucketsBucketidResponse](https://apis.io/schemas/krutrim/krutrim-put-kos-v1-buckets-bucketid-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Krutrim Context](https://apis.io/jsonld/krutrim/krutrim-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Krutrim Cloud API Rules](https://apis.io/rules/krutrim/krutrim-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Krutrim Cloud Authentication](https://apis.io/security/krutrim/krutrim-authentication/)
+- [Krutrim Cloud Domain Security](https://apis.io/security/krutrim/krutrim-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Krutrim Cloud Plans Pricing](https://apis.io/plans/krutrim/krutrim-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.olakrutrim.com/)
+- [Documentation](https://docs.cloud.olakrutrim.com/)
+- [Getting started](https://docs.cloud.olakrutrim.com/getting-started/quickstart)
+- [Pricing](https://www.olakrutrim.com/pricing)
+- [Sign up](https://cloud.olakrutrim.com/signUp)
+- [Support](https://www.olakrutrim.com/support)
+- [Blog](https://blog.olakrutrim.com/)
+- [Terms of service](https://www.olakrutrim.com/terms-and-conditions)
+- [Privacy policy](https://www.olakrutrim.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 56.3** — strong · rubric 0.27.0 · scored 2026-12-05
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 45.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 71.4 |
+| Access clarity | 73.2 |
+
+**Agent readiness 21.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/krutrim/](https://apis.io/providers/krutrim/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Krutrim Cloud: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/krutrim/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
